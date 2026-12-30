@@ -21,12 +21,6 @@ jobs:
         with:
           gradle-version: '8.4'
 
-      - name: Check files
-        run: ls -la
-
-      - name: Extract ZIP
-        run: unzip -o xiuxian.zip
-
       - name: Build Mod
         run: gradle build --no-daemon
 
